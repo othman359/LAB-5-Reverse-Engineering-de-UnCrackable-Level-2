@@ -28,6 +28,8 @@ apres l'extraction du contenue de l'apk :
 <img width="1663" height="564" alt="image" src="https://github.com/user-attachments/assets/dbcbd258-e602-4168-b7d5-42d7c9495a47" />
 <img width="1677" height="382" alt="image" src="https://github.com/user-attachments/assets/0efcf36c-c4f7-45cc-b887-083e79ae9798" />
 Étape 7 — Importer libfoo.so dans Ghidra :
+<img width="1214" height="760" alt="image" src="https://github.com/user-attachments/assets/7cea5280-7b7c-4229-b39d-c86581c09ff9" />
+
 
 
 
